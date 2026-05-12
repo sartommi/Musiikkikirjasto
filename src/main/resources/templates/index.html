@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Musiikkikirjasto</title>
+</head>
+
+<body>
+    <h1>Tervetuloa musiikkikirjastoon</h1>
+    <p>Suomalaisen pop-musiikin hallinta.</p>
+    <p>
+        <a th:href="@{/songlist}">Kappalelista</a>
+        <span> | </span>
+        <a th:href="@{/genrelist}">Genret</a>
+        <span> | </span>
+        <a th:href="@{/artistlist}">Artistit</a>
+    </p>
+</body>
+
+</html>
