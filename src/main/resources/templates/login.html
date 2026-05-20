@@ -12,7 +12,7 @@
     <h1>Kirjaudu sisaan</h1>
 
     <div class="alert alert-danger" th:if="${param.error}">
-        Virheellinen kayttajatunnus tai salasana.
+        Virheellinen käyttäjätunnus tai salasana.
     </div>
     <div class="alert alert-success" th:if="${param.logout}">
         Uloskirjautuminen onnistui.
@@ -20,7 +20,7 @@
 
     <form th:action="@{/login}" method="post" class="mt-3">
         <div class="mb-3">
-            <label for="username" class="form-label">Kayttajatunnus</label>
+            <label for="username" class="form-label">Käyttäjätunnus</label>
             <input type="text" id="username" name="username" class="form-control" />
         </div>
         <div class="mb-3">

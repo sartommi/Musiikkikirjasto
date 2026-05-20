@@ -9,7 +9,7 @@
 </head>
 
 <body class="container py-4">
-    <h1>Lisaa tai muokkaa kappale</h1>
+    <h1>Lisää tai muokkaa kappale</h1>
     <form th:action="@{/savesong}" th:object="${song}" method="post" class="mt-3">
         <input type="hidden" th:field="*{id}" />
 
